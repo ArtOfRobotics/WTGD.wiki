@@ -1,1 +1,2 @@
-This is a custom footer.
+This is our custom WillyWiki footer!
+
